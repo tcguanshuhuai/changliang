@@ -1,0 +1,11 @@
+log_id,user_id,action_type
+101,1,browse
+102,1,browse
+103,1,browse
+104,2,browse
+105,3,click
+106,3,click
+107,4,browse
+108,4,browse
+109,99,browse
+110,99,browse
